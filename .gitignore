@@ -1,0 +1,16 @@
+# build output
+*.dll
+*.o
+*.a
+# downloaded third-party headers (fetched by `make stb`)
+stb_image.h
+stb_image_write.h
+# plugin runtime files
+msGltf_log.txt
+msBoneProbe*.txt
+# test exports and models (do not commit copyrighted models or textures)
+*.glb
+*.gltf
+*.ms3d
+*.bmp
+*.tga
